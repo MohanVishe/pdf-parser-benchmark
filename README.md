@@ -6,6 +6,8 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 
+**Project page:** [mohanvishe.vercel.app/projects/pdf-parser-benchmark](https://mohanvishe.vercel.app/projects/pdf-parser-benchmark) · more projects at [mohanvishe.vercel.app](https://mohanvishe.vercel.app)
+
 ---
 
 ## Why this exists
